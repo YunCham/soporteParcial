@@ -1,0 +1,124 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>ProyectoMultidimensional1</Database>
+    <Server>YUN</Server>
+    <ConnectionString>Data Source=YUN;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>ZLPEj2tj5J9aUB3bumLsLQamF5k=27/11/2025 00:59:3327/11/2025 00:57:31</TimeStamp>
+        <ID>
+          <String>Banco DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>2StJL1TMNa+HdR2xZaV3l+i1mAk=27/11/2025 00:57:5827/11/2025 00:57:58</TimeStamp>
+        <ID>
+          <String>Banco DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>QUgJG2dweZ1FFuUfjcuuEpO5FiA=28/11/2025 19:50:0628/11/2025 19:50:06</TimeStamp>
+        <ID>
+          <String>vReclamo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>f+eP+bZR1+BRvcBsSM8EgRmwCZ0=27/11/2025 01:00:2427/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Dim Tiempo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>sKTirWc0+F/bnUuh9Rwprln04iI=27/11/2025 01:00:3727/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Dim Cliente</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>JfW/QygPW5l+1IvY61ocow24fGk=27/11/2025 01:00:4927/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Dim Canal</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>qCAkmD6UAvhskTYIkXs24ynH5E8=27/11/2025 01:01:0027/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Dim Moneda</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>AgdP9GF2Tmy9d6YEM6statNDOa8=27/11/2025 01:01:1127/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Dim Sucursal</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>iZXqw2kz1e3CU11A3h9VHO94JIo=28/11/2025 19:50:3728/11/2025 19:50:25</TimeStamp>
+        <ID>
+          <String>Dim Sucursal 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>kdAZOvCWUiAs9narjb1mi8yPTKw=28/11/2025 19:51:0828/11/2025 19:50:25</TimeStamp>
+        <ID>
+          <String>Dim Tiempo 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>v6599ULPZ0Q9Q2T759Jdvz1MUCY=28/11/2025 19:50:4828/11/2025 19:50:25</TimeStamp>
+        <ID>
+          <String>Dim Cliente 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>I05JRuguci7ICNGDKXvtGU6pSxs=1/12/2025 20:17:0927/11/2025 00:58:21tNwDdJRsuSu/SlxtqbJv7Pix/as=27/11/2025 00:58:2127/11/2025 00:58:21</TimeStamp>
+        <ID>
+          <String>Banco DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>IWYyLvJrFVpfA4yQUCu7hvEKgTM=30/11/2025 20:41:3428/11/2025 19:50:25tl46XCvdm+E7DYVzLUFyWVv3fQA=28/11/2025 19:50:2528/11/2025 19:50:25</TimeStamp>
+        <ID>
+          <String>cReclamo</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>sSopWPOmYqh9empoN7vrx0Hh4g4=26/11/2025 19:57:1126/11/2025 19:57:11</TimeStamp>
+      <ID>
+        <String>ProyectoMultidimensional1</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-12-02T00:32:42.84Z</LastDeployed>
+</DeploymentSnapshot>

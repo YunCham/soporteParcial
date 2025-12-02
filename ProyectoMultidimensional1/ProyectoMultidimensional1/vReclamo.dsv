@@ -1,0 +1,192 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="da1d29d5-d2a4-4d8b-8c33-06de071005a4" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>vReclamo</ID>
+  <Name>vReclamo</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Banco DWH</DataSourceID>
+  <Schema>
+    <xs:schema id="vReclamo" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="vReclamo" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="5135b6c5-71ea-44d2-8a15-96492e8db299">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_FactReclamo" msprop:DbTableName="FactReclamo" msprop:FriendlyName="FactReclamo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="b2848601-a398-465d-b8fa-8949c1254d2d">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FechaReclamo" msprop:FriendlyName="FechaReclamo" msprop:DbColumnName="FechaReclamo" msprop:design-time-name="eee57fd5-82dd-469a-9b3c-3e63e7be381f">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FechaRespuesta" msprop:FriendlyName="FechaRespuesta" msprop:DbColumnName="FechaRespuesta" msprop:design-time-name="875ebec9-5797-4a7c-98b6-1880a838cd1a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ClienteId" msprop:FriendlyName="ClienteId" msprop:DbColumnName="ClienteId" msprop:design-time-name="04ac9ab5-8526-4edd-9f8e-1a8956b86014" type="xs:long" />
+                  <xs:element name="SucursalId" msprop:FriendlyName="SucursalId" msprop:DbColumnName="SucursalId" msprop:design-time-name="f13a7aea-877f-4fc9-a6bf-50901acc225d" type="xs:long" />
+                  <xs:element name="Categoria" msprop:FriendlyName="Categoria" msprop:DbColumnName="Categoria" msprop:design-time-name="ca04b46e-0573-48c1-9649-f0bd547ad546">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="32" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TotalReclamos" msprop:FriendlyName="TotalReclamos" msprop:DbColumnName="TotalReclamos" msprop:design-time-name="31d2d97f-173e-44f0-b863-cc86421569d9" type="xs:int" minOccurs="0" />
+                  <xs:element name="TotalResueltos" msprop:FriendlyName="TotalResueltos" msprop:DbColumnName="TotalResueltos" msprop:design-time-name="e88b942a-7e83-45ae-8810-a3fcdba173bc" type="xs:int" minOccurs="0" />
+                  <xs:element name="TotalNoResueltos" msprop:FriendlyName="TotalNoResueltos" msprop:DbColumnName="TotalNoResueltos" msprop:design-time-name="3bf89edf-076d-4945-9854-e8a20cfe3523" type="xs:int" minOccurs="0" />
+                  <xs:element name="PorcentajeResueltos" msprop:FriendlyName="PorcentajeResueltos" msprop:DbColumnName="PorcentajeResueltos" msprop:design-time-name="f7b6cc1d-dcea-4ea9-bdb0-ca7beb13e3b9" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="PromedioDiasRespuesta" msprop:FriendlyName="PromedioDiasRespuesta" msprop:DbColumnName="PromedioDiasRespuesta" msprop:design-time-name="3b7112f0-7301-4613-a6fb-8b4b9c9eba61" type="xs:double" />
+                  <xs:element name="PromedioFrecuenciaDias" msprop:FriendlyName="PromedioFrecuenciaDias" msprop:DbColumnName="PromedioFrecuenciaDias" msprop:design-time-name="fba5acd3-6f7c-413e-bef5-aa9570a9010c" type="xs:double" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimCliente" msprop:DbTableName="DimCliente" msprop:FriendlyName="DimCliente" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="3b0d019e-03c5-47a7-9661-59f52427d692">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ClienteId" msprop:FriendlyName="ClienteId" msprop:DbColumnName="ClienteId" msprop:design-time-name="2dbdc554-900e-4108-b6de-71018f36f992" type="xs:long" />
+                  <xs:element name="TipoCliente" msprop:FriendlyName="TipoCliente" msprop:DbColumnName="TipoCliente" msprop:design-time-name="678e9cf2-a178-4a69-a580-2c5c6d4dfcb8">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="16" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NombreCliente" msprop:FriendlyName="NombreCliente" msprop:DbColumnName="NombreCliente" msprop:design-time-name="60bbeefe-4e4f-4b0b-9a75-16702541171c" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="302" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NombrePais" msprop:FriendlyName="NombrePais" msprop:DbColumnName="NombrePais" msprop:design-time-name="899f791e-791e-43a2-ba26-56028b0ce49f" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="128" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimTiempo" msprop:DbTableName="DimTiempo" msprop:FriendlyName="DimTiempo" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="72413741-52dc-4e95-a8a4-e7ce01a408bd">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="Fecha" msprop:FriendlyName="Fecha" msprop:DbColumnName="Fecha" msprop:design-time-name="32880363-a72d-4d7c-b2b7-2c9f09e88b5a">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Año" msprop:FriendlyName="Año" msprop:DbColumnName="Año" msprop:design-time-name="763a6cc0-d727-4617-a45c-5a6e34771f68" type="xs:int" minOccurs="0" />
+                  <xs:element name="Mes" msprop:FriendlyName="Mes" msprop:DbColumnName="Mes" msprop:design-time-name="4f7961ad-ed13-4812-9d4f-fa0a1f56a7fa" type="xs:int" minOccurs="0" />
+                  <xs:element name="Dia" msprop:FriendlyName="Dia" msprop:DbColumnName="Dia" msprop:design-time-name="77010447-3079-4377-b281-f716b4fe0501" type="xs:int" minOccurs="0" />
+                  <xs:element name="NombreDia" msprop:FriendlyName="NombreDia" msprop:DbColumnName="NombreDia" msprop:design-time-name="8d288d1d-e837-4c9b-8820-f9153b18d256" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NombreMes" msprop:FriendlyName="NombreMes" msprop:DbColumnName="NombreMes" msprop:design-time-name="89120817-0474-482b-a445-6b75ff60d2b5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DimSucursal" msprop:DbTableName="DimSucursal" msprop:FriendlyName="DimSucursal" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="6294f7ef-db60-49c6-882d-4b894d2d8fb6">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="SucursalId" msprop:FriendlyName="SucursalId" msprop:DbColumnName="SucursalId" msprop:design-time-name="25a2a7b2-604c-4f8e-9406-8560eda76717" type="xs:long" />
+                  <xs:element name="NombreSucursal" msprop:FriendlyName="NombreSucursal" msprop:DbColumnName="NombreSucursal" msprop:design-time-name="5b065f00-d2ed-4679-8e0e-c3aaf6627673">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="128" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NombreCiudad" msprop:FriendlyName="NombreCiudad" msprop:DbColumnName="NombreCiudad" msprop:design-time-name="4b0bf717-5d0c-4b09-aa55-be3042794ef8">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="128" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimCliente" />
+          <xs:field xpath="ClienteId" />
+        </xs:unique>
+        <xs:unique name="dbo_DimTiempo_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimTiempo" />
+          <xs:field xpath="Fecha" />
+        </xs:unique>
+        <xs:unique name="dbo_DimSucursal_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DimSucursal" />
+          <xs:field xpath="SucursalId" />
+        </xs:unique>
+        <xs:keyref name="FK_FactReclamoo_DimCliente" refer="Constraint1">
+          <xs:selector xpath=".//dbo_FactReclamo" />
+          <xs:field xpath="ClienteId" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactReclamo_DimTiempo" refer="dbo_DimTiempo_Constraint1">
+          <xs:selector xpath=".//dbo_FactReclamo" />
+          <xs:field xpath="FechaReclamo" />
+        </xs:keyref>
+        <xs:keyref name="FK_FactReclamo_DimSucursal" refer="dbo_DimSucursal_Constraint1">
+          <xs:selector xpath=".//dbo_FactReclamo" />
+          <xs:field xpath="SucursalId" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <vReclamo xmlns="" />
+  </Schema>
+</DataSourceView>

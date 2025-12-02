@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.bancoDB_v2"
+  DTS:DTSID="{7ACF9D82-A5F2-4773-9EB5-43A64918B35F}"
+  DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=.;Initial Catalog=bancoDB_v2;Integrated Security=True;Encrypt=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
